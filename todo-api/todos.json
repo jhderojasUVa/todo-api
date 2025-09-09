@@ -1,0 +1,12 @@
+[
+  {
+    "id": "3b8f36c4-1e5f-4d4b-85d7-1a0e1b12b509",
+    "task": "Learn Python",
+    "completed": false
+  },
+  {
+    "id": "a2c9d7e6-8f42-4b3a-9c1d-8f2a1e0b5d4c",
+    "task": "Build an API",
+    "completed": true
+  }
+]
